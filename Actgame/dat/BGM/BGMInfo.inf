@@ -1,0 +1,60 @@
+>1
+BGM = BGM1.wav
+BGMLoopPoint = 6597
+LISTTITLE = 野砲隊行進曲
+BGMTITLE = 野砲隊行進曲 / The U.S.Field Artillery March
+Auther = ジョン・フィリップ・スーザ / John Philip Sousa
+>2
+BGM = BGM2.wav
+BGMLoopPoint = 14040
+LISTTITLE = トロイカ
+BGMTITLE = トロイカ / Тройка
+Auther = 民謡
+>3
+BGM = BGM3.wav
+BGMLoopPoint = 34672
+LISTTITLE = アンネン・ポルカ
+BGMTITLE = アンネン・ポルカ / Annen Polka
+Auther = ヨハン・シュトラウス2世 / Johann Strauss II.
+>4
+BGM = BGM4.wav
+BGMLoopPoint = 22400
+LISTTITLE = 化石
+BGMTITLE = 化石 / Fossiles
+Auther = サン・サーンス / Charles Camille Saint-Saens
+>5
+BGM = BGM5.wav
+BGMLoopPoint = 56600
+LISTTITLE = カノン，アイネクライネ，ハンガリー狂詩曲 メドレー
+BGMTITLE = カノン - アイネ・クライネ・ナハトムジーク - ハンガリー狂詩曲第6番 / Canon - Eine kleine Nachtmusik - Hungarian RhapsodyVI
+Auther = パッヘルベル - モーツアルト - リスト / Johann Pachelbel - Mozart - Liszt Ferenc
+>6
+BGM = BGM6.wav
+BGMLoopPoint = 8550
+LISTTITLE = バーナムとベイリーのお気に入り
+BGMTITLE = バーナムとベイリーのお気に入り / Barnum and Bailey's Favorite March
+Auther = カール・キング / Karl L. King
+>7
+BGM = BGM7.wav
+BGMLoopPoint = 12639
+LISTTITLE = 遺作
+BGMTITLE = 遺作 / Waltz E Minor
+Auther = ショパン / Chopin
+>8
+BGM = BGM8.wav
+BGMLoopPoint = 11067
+LISTTITLE = ピアノ協奏曲第１番，乙女の祈り　メドレー
+BGMTITLE = ピアノ協奏曲第１番 - 乙女の祈り / Piano Concerto No.1 - Modlitwa dziewicy
+Auther = チャイコフスキー - テクラ・バダジェフスカ / Tchaikovsky - Tekla Badarzewska
+>9
+BGM = BGM9.wav
+BGMLoopPoint = 1312
+LISTTITLE = ゆっくりいこう
+BGMTITLE = ゆっくりいこう / Leisurely
+Auther = ☆ありゅ☆ / ARYU
+>10
+BGM = BGM10.wav
+BGMLoopPoint = 11045
+LISTTITLE = サッキヤルヴェン・ポルカ
+BGMTITLE = サッキヤルヴェン・ポルカ / Sakkijarven Polkka
+Auther = フィンランド民謡 / Finland Folk Song

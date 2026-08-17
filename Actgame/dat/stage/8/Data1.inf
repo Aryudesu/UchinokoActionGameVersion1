@@ -1,0 +1,7 @@
+> StageData
+Time = 0
+ScrollMode = 5
+StageAppear = 0
+StageMoving = 0,0,0,0,0
+> BGMData
+BGM = 8

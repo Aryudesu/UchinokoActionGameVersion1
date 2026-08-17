@@ -1,0 +1,35 @@
+>1
+BGM = BGM1.wav
+BGMLoopPoint = 6595
+BGMTITLE = 野砲隊行進曲 / The U.S.Field Artillery March
+Auther = ジョン・フィリップ・スーザ / John Philip Sousa
+>2
+BGM = BGM2.wav
+BGMLoopPoint = 14040
+BGMTITLE = トロイカ / Тройка
+Auther = 民謡
+>3
+BGM = BGM3.wav
+BGMLoopPoint = 34672
+BGMTITLE = アンネン・ポルカ / Annen - Polka
+Auther = ヨハン・シュトラウス2世 / Johann Strauss II.
+>4
+BGM = BGM4.wav
+BGMLoopPoint = 22400
+BGMTITLE = 化石 / Fossiles
+Auther = サン・サーンス / Charles Camille Saint-Saens
+>5
+BGM = BGM5.wav
+BGMLoopPoint = 56600
+BGMTITLE = カノン - アイネ・クライネ - ハンガリー狂詩曲
+Auther = パッヘルベル - モーツアルト - リスト / Johann Pachelbel - Mozart - Liszt Ferenc
+>6
+BGM = BGM6.wav
+BGMLoopPoint = 8550
+BGMTITLE = バーナムとベイリーのお気に入り
+Auther = カール・キング / Karl L. King
+>7
+BGM = BGM7.wav
+BGMLoopPoint = 12639
+BGMTITLE = 遺作 / Waltz E Minor
+Auther = ショパン / Chopin

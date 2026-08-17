@@ -1,0 +1,10 @@
+>StageData
+Time = 0
+ScrollMode = 4
+StageAppear = 0
+StageMoving = 0,0
+>ImgDat
+Background = haikei3.bmp
+Background2 = haikei3.bmp
+>BGMData
+BGM = 2

@@ -1,0 +1,10 @@
+> StageData
+GameMode = 0
+Time = 300
+ScrollMode = 0
+StageMoving = 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+>ImgDat
+Background = haikei8.bmp
+Background2 = haikei8.bmp
+> BGMData
+BGM = 4
